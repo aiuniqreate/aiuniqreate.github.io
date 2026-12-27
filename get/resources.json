@@ -1,0 +1,191 @@
+{
+  "account": "aiuniqreate",
+  "featured": "stack",
+  "studio": "https://aiuniqreate.github.io/",
+  "booking": "https://calendar.google.com/calendar/appointments/schedules/AcZssZ2-zQHndjFZctDJouTYvpHkKkFrll1eGD4zc84uXa9OcQ-swJBV1OD_rSlD6xRes8-xu17uL5Sj",
+  "resources": [
+    {
+      "slug": "stack",
+      "keywords": [
+        "stack",
+        "repos",
+        "8repos",
+        "claude-stack"
+      ],
+      "title": "8 Open-Source Repos That Turn Claude Into a 3D, Game, Design & Automation Studio",
+      "summary": "The full list from the post, grouped into Design, 3D & Realism, Agent Workflows and Automation, plus a setup prompt you can paste straight into Claude.",
+      "note": "Claude skills and Claude Code need a Claude Pro subscription (or an API plan). The repos themselves are open source.",
+      "groups": [
+        {
+          "name": "Design",
+          "items": [
+            {
+              "n": "01",
+              "name": "skills",
+              "desc": "frontend-design, canvas-design and theme-factory, so the UI stops looking templated",
+              "url": "https://github.com/anthropics/skills"
+            },
+            {
+              "n": "02",
+              "name": "knowledge-work-plugins",
+              "desc": "design plugin that critiques screens and audits your design system",
+              "url": "https://github.com/anthropics/knowledge-work-plugins"
+            }
+          ]
+        },
+        {
+          "name": "3D & Realism",
+          "items": [
+            {
+              "n": "03",
+              "name": "make-3d-look-real",
+              "desc": "ten checked steps that take a flat three.js scene to a cinematic one",
+              "url": "https://github.com/aiuniqreate/make-3d-look-real",
+              "own": true,
+              "extra": {
+                "label": "Live 10-step demo",
+                "url": "https://aiuniqreate.github.io/make-3d-look-real/example/"
+              }
+            },
+            {
+              "n": "04",
+              "name": "three.js",
+              "desc": "the JavaScript 3D library behind playable browser scenes and games",
+              "url": "https://github.com/mrdoob/three.js"
+            }
+          ]
+        },
+        {
+          "name": "Agent Workflows",
+          "items": [
+            {
+              "n": "05",
+              "name": "claude-code",
+              "desc": "the agent that plans, writes, runs and fixes the build",
+              "url": "https://github.com/anthropics/claude-code"
+            },
+            {
+              "n": "06",
+              "name": "claude-cookbooks",
+              "desc": "official recipes for tool use, orchestrators and subagents",
+              "url": "https://github.com/anthropics/claude-cookbooks"
+            }
+          ]
+        },
+        {
+          "name": "Automation",
+          "items": [
+            {
+              "n": "07",
+              "name": "claude-plugins-official",
+              "desc": "official plugin directory, including ralph-loop that repeats until done",
+              "url": "https://github.com/anthropics/claude-plugins-official"
+            },
+            {
+              "n": "08",
+              "name": "ext-apps",
+              "desc": "MCP Apps that render interactive charts, forms and dashboards inside Claude",
+              "url": "https://github.com/modelcontextprotocol/ext-apps"
+            }
+          ]
+        }
+      ],
+      "copyLabel": "Claude setup prompt",
+      "copy": "Set up this open-source stack so you can build 3D scenes, browser games, design and automation with me.\n\nDESIGN\n01. skills: frontend-design, canvas-design and theme-factory, so the UI stops looking templated\nhttps://github.com/anthropics/skills\n02. knowledge-work-plugins: design plugin that critiques screens and audits your design system\nhttps://github.com/anthropics/knowledge-work-plugins\n\n3D & REALISM\n03. make-3d-look-real: ten checked steps that take a flat three.js scene to a cinematic one\nhttps://github.com/aiuniqreate/make-3d-look-real\nLive demo: https://aiuniqreate.github.io/make-3d-look-real/example/\n04. three.js: the JavaScript 3D library behind playable browser scenes and games\nhttps://github.com/mrdoob/three.js\n\nAGENT WORKFLOWS\n05. claude-code: the agent that plans, writes, runs and fixes the build\nhttps://github.com/anthropics/claude-code\n06. claude-cookbooks: official recipes for tool use, orchestrators and subagents\nhttps://github.com/anthropics/claude-cookbooks\n\nAUTOMATION\n07. claude-plugins-official: official plugin directory, including ralph-loop that repeats until done\nhttps://github.com/anthropics/claude-plugins-official\n08. ext-apps: MCP Apps that render interactive charts, forms and dashboards inside Claude\nhttps://github.com/modelcontextprotocol/ext-apps\n\nFor each repo, tell me in one line what it does and how to add it to my setup. Then suggest which one to start with for a playable 3D browser scene.",
+      "links": [
+        {
+          "label": "make-3d-look-real on GitHub",
+          "url": "https://github.com/aiuniqreate/make-3d-look-real",
+          "kind": "primary"
+        },
+        {
+          "label": "Live 10-step 3D demo",
+          "url": "https://aiuniqreate.github.io/make-3d-look-real/example/"
+        },
+        {
+          "label": "Play Neon Bike Ride",
+          "url": "https://aiuniqreate.github.io/neon-bike-ride/"
+        }
+      ]
+    },
+    {
+      "slug": "3d",
+      "keywords": [
+        "3d",
+        "real",
+        "realism",
+        "make-3d-look-real",
+        "make3d"
+      ],
+      "title": "make-3d-look-real: 10-Step 3D Realism Claude Skill & Interactive Demo",
+      "summary": "An open-source Claude skill that upgrades a flat three.js scene in ten checked steps: models, PBR textures, emissive maps, image-based lighting, soft shadows, reflection, roughness, fog, particles, and bloom + ACES.",
+      "note": "The skill is open source (MIT). Installing and running Claude skills requires a Claude Pro subscription.",
+      "copyLabel": "Prompt for Claude",
+      "copy": "Use the make-3d-look-real skill on my three.js scene.\n\nSkill: https://github.com/aiuniqreate/make-3d-look-real\nLive 10-step demo: https://aiuniqreate.github.io/make-3d-look-real/example/\n\nTake a \"before\" screenshot first, then upgrade the look in this order, checking a screenshot after every step:\n1. High-poly models\n2. PBR textures\n3. Emissive maps\n4. Image-based lighting\n5. Soft shadows\n6. Planar reflection\n7. Roughness map\n8. Atmospheric fog\n9. GPU particles\n10. Bloom + ACES tone mapping\n\nDo not change controls, scoring or camera behaviour. Tell me which step you are on, and keep the frame rate at 30 fps or more on phones and 60 fps on desktop.",
+      "links": [
+        {
+          "label": "Get the skill on GitHub",
+          "url": "https://github.com/aiuniqreate/make-3d-look-real",
+          "kind": "primary"
+        },
+        {
+          "label": "Try the live 10-step demo",
+          "url": "https://aiuniqreate.github.io/make-3d-look-real/example/"
+        }
+      ]
+    },
+    {
+      "slug": "neon",
+      "keywords": [
+        "neon",
+        "bike",
+        "neon-bike",
+        "neon-bike-ride",
+        "city"
+      ],
+      "title": "Neon Bike Ride: Playable Browser City",
+      "summary": "A playable neon city you ride through right in your browser. No download, no install. Open it on desktop or phone and ride.",
+      "copyLabel": "Share text",
+      "copy": "Neon Bike Ride, a playable neon city in the browser by AIUNIQreate: https://aiuniqreate.github.io/neon-bike-ride/",
+      "links": [
+        {
+          "label": "Play Neon Bike Ride",
+          "url": "https://aiuniqreate.github.io/neon-bike-ride/",
+          "kind": "primary"
+        },
+        {
+          "label": "See how the 3D look was built",
+          "url": "https://aiuniqreate.github.io/make-3d-look-real/example/"
+        }
+      ]
+    },
+    {
+      "slug": "gift-rush",
+      "keywords": [
+        "gift-rush",
+        "giftrush",
+        "gift",
+        "christmas"
+      ],
+      "title": "Gift Rush: Playable Holiday Browser Game",
+      "summary": "A playable holiday browser game built with Muse. Jump in on itch.io and see how far you get.",
+      "copyLabel": "Share text",
+      "copy": "Gift Rush, a playable holiday browser game by AIUNIQreate: https://aiuniqreate.itch.io/gift-rush",
+      "links": [
+        {
+          "label": "Play Gift Rush on itch.io",
+          "url": "https://aiuniqreate.itch.io/gift-rush",
+          "kind": "primary"
+        }
+      ]
+    }
+  ],
+  "posts": {
+    "2136830396293611728": "3d",
+    "2136830397467984315": "3d",
+    "2136546244201771241": "3d",
+    "2136546245183152172": "3d",
+    "2136403904967659761": "gift-rush",
+    "2136037352179187726": "gift-rush"
+  }
+}

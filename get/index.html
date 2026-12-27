@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070b14">
+  <meta name="color-scheme" content="dark">
+  <title>AIUNIQreate X Resources: Unlock the Prompt, Repo or Demo</title>
+  <meta name="description" content="Paste the link to the AIUNIQreate X post you came from to unlock the full prompt, repo, or playable demo.">
+  <link rel="canonical" href="https://aiuniqreate.github.io/get/">
+  <meta property="og:title" content="AIUNIQreate X Resources">
+  <meta property="og:description" content="Paste the link to the X post you came from to unlock the full prompt, repo, or demo.">
+  <meta property="og:image" content="https://aiuniqreate.github.io/og.jpg">
+  <meta property="og:url" content="https://aiuniqreate.github.io/get/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #070b14;
+      --ink: #f4f1ea;
+      --muted: #b0aaba;
+      --line: rgba(255, 255, 255, 0.1);
+      --line-strong: rgba(255, 255, 255, 0.18);
+      --card: rgba(14, 18, 32, 0.78);
+      --lime: #c8ff2e;
+      --lime-ink: #101400;
+      --violet: #9b8cff;
+      --cyan: #6ed7ef;
+      --emerald: #4fe0a8;
+      --font: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      --mono: "IBM Plex Mono", ui-monospace, monospace;
+      --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: var(--font);
+      color: var(--ink);
+      line-height: 1.55;
+      background:
+        radial-gradient(820px 380px at 86% -6%, rgba(155, 140, 255, 0.22), transparent 60%),
+        radial-gradient(680px 320px at 4% 2%, rgba(200, 255, 46, 0.09), transparent 55%),
+        radial-gradient(620px 320px at 60% 60%, rgba(110, 215, 239, 0.08), transparent 60%),
+        linear-gradient(180deg, #070b14 0%, #0b1020 50%, #070b14 100%);
+      background-attachment: fixed;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: "";
+      position: fixed; inset: 0;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+      -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 20%, transparent 75%);
+    }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+    button, input { font: inherit; color: inherit; }
+    [hidden] { display: none !important; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin: 0 auto; position: relative; }
+    @media (max-width: 520px) { .wrap { width: calc(100% - 28px); } }
+
+    /* Header */
+    .top {
+      position: sticky; top: 0; z-index: 20;
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      background: rgba(7, 11, 20, 0.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 68px; }
+    .who { display: flex; align-items: center; gap: 12px; text-decoration: none; min-width: 0; }
+    .avatar {
+      width: 44px; height: 44px; border-radius: 12px; flex: 0 0 auto;
+      overflow: hidden; position: relative;
+      background: linear-gradient(145deg, #18203a, #0d1222);
+      box-shadow: 0 0 0 1px var(--line-strong), 0 0 24px rgba(155, 140, 255, 0.25);
+    }
+    .avatar img { position: absolute; width: 150%; height: auto; left: -25%; top: -6%; }
+    .who strong { display: block; font-size: 15px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+    .who span { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.2; }
+    .top-links { display: flex; align-items: center; gap: 8px; }
+    .top-links a { text-decoration: none; font-size: 13px; color: var(--muted); padding: 8px 12px; border-radius: 9px; border: 1px solid var(--line); white-space: nowrap; }
+    .top-links a:hover { color: var(--ink); border-color: var(--line-strong); }
+    @media (max-width: 520px) { .top-links a.studio { display: none; } }
+
+    /* Hero */
+    main { padding: 56px 0 40px; }
+    @media (max-width: 520px) { main { padding-top: 32px; } }
+    .hero { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 28px; align-items: center; }
+    @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--cyan); margin: 0 0 16px;
+      padding: 6px 12px; border-radius: 999px;
+      border: 1px solid rgba(110, 215, 239, 0.28); background: rgba(110, 215, 239, 0.07);
+    }
+    .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--lime); box-shadow: 0 0 10px var(--lime); }
+    h1 {
+      margin: 0; font-weight: 800; letter-spacing: -0.04em; line-height: 1.04;
+      font-size: clamp(2.1rem, 5vw, 3.6rem);
+    }
+    h1 em {
+      font-style: normal;
+      background: linear-gradient(90deg, var(--lime), #e6ff9a 40%, var(--cyan));
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .sub { margin: 18px 0 0; color: var(--muted); font-size: 1.02rem; max-width: 36rem; }
+    .sub b { color: var(--ink); font-weight: 700; }
+
+    .mascot-stage { position: relative; display: flex; justify-content: center; align-items: flex-end; min-height: 300px; }
+    .mascot-stage::before {
+      content: ""; position: absolute; inset: 10% 0 0;
+      background: radial-gradient(closest-side, rgba(155, 140, 255, 0.38), rgba(110, 215, 239, 0.12) 55%, transparent 75%);
+      filter: blur(6px);
+    }
+    .mascot-stage img { position: relative; width: 230px; filter: drop-shadow(0 24px 40px rgba(0,0,0,0.55)); }
+    @media (max-width: 860px) { .mascot-stage { display: none; } }
+
+    /* Unlock form */
+    .unlock {
+      margin-top: 30px;
+      padding: 10px;
+      border-radius: 18px;
+      background: var(--card);
+      border: 1px solid var(--line-strong);
+      backdrop-filter: blur(16px); -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255,255,255,0.05);
+      display: flex; gap: 10px; align-items: stretch;
+      max-width: 760px;
+    }
+    .unlock:focus-within { border-color: rgba(200, 255, 46, 0.55); box-shadow: 0 24px 60px rgba(0,0,0,0.4), 0 0 0 4px rgba(200, 255, 46, 0.1); }
+    .unlock input {
+      flex: 1 1 auto; min-width: 0;
+      background: rgba(255, 255, 255, 0.035);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 15px 16px;
+      font-family: var(--mono); font-size: 14px;
+      outline: none;
+    }
+    .unlock input::placeholder { color: #7d7890; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      background: var(--lime); color: var(--lime-ink);
+      border: 1px solid transparent; border-radius: 12px;
+      padding: 13px 20px; font-weight: 800; letter-spacing: -0.02em;
+      text-decoration: none; cursor: pointer; text-align: center; white-space: nowrap;
+      transition: transform 0.18s var(--ease), box-shadow 0.18s var(--ease);
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 10px 28px rgba(200, 255, 46, 0.22); }
+    .btn-ghost { background: rgba(255,255,255,0.04); color: var(--ink); border-color: var(--line-strong); }
+    .btn-ghost:hover { box-shadow: none; border-color: rgba(255,255,255,0.35); }
+    @media (max-width: 600px) {
+      .unlock { flex-direction: column; }
+      .unlock input { padding: 14px; font-size: 13.5px; }
+      .unlock .btn { width: 100%; padding: 14px; }
+    }
+
+    .steps { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 16px 0 0; padding: 0; list-style: none; color: var(--muted); font-size: 13.5px; }
+    .steps li { display: flex; align-items: center; gap: 8px; }
+    .steps b { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 7px; font-family: var(--mono); font-size: 11px; color: var(--ink); background: rgba(255,255,255,0.06); border: 1px solid var(--line); }
+    .quick { margin: 14px 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13.5px; color: var(--muted); }
+    .chip {
+      font-family: var(--mono); font-size: 12.5px; cursor: pointer;
+      padding: 5px 11px; border-radius: 999px;
+      border: 1px solid var(--line-strong); background: rgba(255,255,255,0.04); color: var(--ink);
+    }
+    .chip:hover { border-color: var(--cyan); color: var(--cyan); }
+    .hint {
+      margin: 16px 0 0; max-width: 760px;
+      padding: 12px 14px; border-radius: 12px;
+      border: 1px solid rgba(224, 177, 90, 0.4); background: rgba(224, 177, 90, 0.08);
+      color: #f1d9a8; font-size: 14px;
+    }
+    .hint code, .quick code { font-family: var(--mono); }
+
+    /* Result */
+    .result { margin-top: 44px; scroll-margin-top: 84px; }
+    .result.reveal { animation: rise 0.55s var(--ease) both; }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    .status-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 14px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-family: var(--mono); font-size: 12px; letter-spacing: 0.06em; text-transform: uppercase;
+      padding: 6px 11px; border-radius: 999px;
+      color: var(--emerald); border: 1px solid rgba(79, 224, 168, 0.4); background: rgba(79, 224, 168, 0.09);
+    }
+    .status-note { color: var(--muted); font-size: 14px; }
+
+    .card {
+      position: relative;
+      border-radius: 22px;
+      padding: 30px;
+      background: linear-gradient(160deg, rgba(20, 25, 44, 0.86), rgba(10, 13, 24, 0.9));
+      border: 1px solid var(--line-strong);
+      backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255,255,255,0.06);
+      overflow: hidden;
+    }
+    .card::before {
+      content: ""; position: absolute; left: 0; right: 0; top: 0; height: 2px;
+      background: linear-gradient(90deg, var(--lime), var(--cyan), var(--violet));
+    }
+    @media (max-width: 600px) { .card { padding: 20px 16px; border-radius: 18px; } }
+    .card h2 { margin: 0; font-size: clamp(1.45rem, 3vw, 2.1rem); line-height: 1.15; letter-spacing: -0.035em; font-weight: 800; }
+    .card .summary { margin: 12px 0 0; color: var(--muted); max-width: 48rem; }
+    .note {
+      margin: 14px 0 0; display: inline-flex; gap: 8px; align-items: flex-start;
+      font-size: 13px; color: #d9d2ff;
+      padding: 8px 12px; border-radius: 10px;
+      border: 1px solid rgba(155, 140, 255, 0.32); background: rgba(155, 140, 255, 0.09);
+    }
+
+    .groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-top: 24px; }
+    @media (max-width: 720px) { .groups { grid-template-columns: 1fr; } }
+    .group { border: 1px solid var(--line); border-radius: 16px; padding: 14px; background: rgba(255,255,255,0.025); }
+    .group h3 { margin: 0 0 8px; font-family: var(--mono); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--cyan); font-weight: 500; }
+    .repo { display: grid; grid-template-columns: 34px minmax(0, 1fr); gap: 10px; padding: 10px 8px; border-radius: 12px; text-decoration: none; }
+    .repo:hover { background: rgba(255,255,255,0.045); }
+    .repo .n { font-family: var(--mono); font-size: 13px; color: var(--lime); padding-top: 2px; }
+    .repo .name { font-weight: 700; letter-spacing: -0.01em; overflow-wrap: anywhere; }
+    .repo .own { display: inline-block; font-family: var(--mono); font-size: 10.5px; font-weight: 500; color: var(--lime-ink); background: var(--lime); padding: 2px 6px; border-radius: 6px; margin-left: 6px; vertical-align: 2px; white-space: nowrap; }
+    .repo .desc { display: block; color: var(--muted); font-size: 13.5px; line-height: 1.45; margin-top: 2px; }
+    .repo .extra { display: inline-block; margin-top: 6px; font-size: 13px; color: var(--cyan); text-decoration: underline; text-underline-offset: 3px; }
+
+    .copyblock { margin-top: 24px; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: rgba(3, 5, 11, 0.6); }
+    .copyhead { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 10px 12px 10px 16px; border-bottom: 1px solid var(--line); background: rgba(255,255,255,0.03); }
+    .copyhead span { font-family: var(--mono); font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .copybtn {
+      display: inline-flex; align-items: center; gap: 7px;
+      border: 1px solid var(--line-strong); background: rgba(255,255,255,0.05); color: var(--ink);
+      border-radius: 9px; padding: 7px 13px; font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .copybtn:hover { border-color: var(--lime); }
+    .copybtn.done { background: var(--lime); color: var(--lime-ink); border-color: var(--lime); }
+    pre.copytext {
+      margin: 0; padding: 16px;
+      font-family: var(--mono); font-size: 13px; line-height: 1.6; color: #e6e2da;
+      white-space: pre-wrap; overflow-wrap: anywhere;
+      max-height: 420px; overflow: auto;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+    @media (max-width: 520px) { .links .btn { width: 100%; } }
+
+    /* Studio CTA */
+    .studio-cta {
+      margin-top: 18px;
+      display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 18px; align-items: center;
+      padding: 22px 26px; border-radius: 20px;
+      border: 1px solid rgba(155, 140, 255, 0.3);
+      background:
+        radial-gradient(420px 160px at 100% 0%, rgba(155, 140, 255, 0.22), transparent 70%),
+        rgba(14, 18, 32, 0.8);
+    }
+    .studio-cta h3 { margin: 0; font-size: 1.2rem; letter-spacing: -0.02em; }
+    .studio-cta p { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+    .studio-cta .cta-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    @media (max-width: 760px) { .studio-cta { grid-template-columns: 1fr; padding: 20px 18px; } }
+    @media (max-width: 520px) { .studio-cta .btn { width: 100%; } }
+
+    /* Picker */
+    .picker { margin-top: 40px; }
+    .picker h3 { margin: 0 0 14px; font-family: var(--mono); font-size: 12.5px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+    .picker-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .picker-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .picker-grid { grid-template-columns: 1fr; } }
+    .pick {
+      text-align: left; cursor: pointer;
+      padding: 16px; border-radius: 16px;
+      border: 1px solid var(--line); background: rgba(255,255,255,0.03);
+      transition: border-color 0.18s var(--ease), transform 0.18s var(--ease);
+    }
+    .pick:hover { border-color: rgba(110, 215, 239, 0.5); transform: translateY(-2px); }
+    .pick[aria-current="true"] { border-color: rgba(200, 255, 46, 0.6); background: rgba(200, 255, 46, 0.05); }
+    .pick .k { font-family: var(--mono); font-size: 12px; color: var(--lime); }
+    .pick strong { display: block; margin-top: 6px; font-size: 14.5px; line-height: 1.3; letter-spacing: -0.01em; }
+
+    footer { border-top: 1px solid var(--line); margin-top: 30px; padding: 22px 0 34px; color: var(--muted); font-size: 13px; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 20px; }
+    footer a { color: var(--muted); text-decoration: none; }
+    footer a:hover { color: var(--ink); }
+    .foot-links { display: flex; flex-wrap: wrap; gap: 16px; }
+    :focus-visible { outline: 2px solid var(--cyan); outline-offset: 2px; }
+    @media (prefers-reduced-motion: reduce) { .result.reveal { animation: none; } html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="who" href="https://x.com/aiuniqreate" target="_blank" rel="noopener noreferrer" aria-label="@aiuniqreate on X">
+        <span class="avatar"><img src="../assets/mascots/mascot-wave-white.webp" alt="AIUNIQreate hoodie mascot" width="852" height="1200"></span>
+        <span><strong>AIUNIQreate X Resources</strong><span>@aiuniqreate</span></span>
+      </a>
+      <nav class="top-links" aria-label="Studio">
+        <a class="studio" href="../">Studio</a>
+        <a href="https://x.com/aiuniqreate" target="_blank" rel="noopener noreferrer">Follow on X</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="heroTitle">
+      <div>
+        <p class="eyebrow"><i></i> Share to unlock · @aiuniqreate</p>
+        <h1 id="heroTitle">Paste the link to the X post <em>you came from</em></h1>
+        <p class="sub">On X, tap the <b>Share</b> icon → <b>Copy link</b>, then paste it below to unlock the full prompt, repo, or demo.</p>
+
+        <form class="unlock" id="unlockForm" novalidate>
+          <input id="unlockInput" name="link" type="text" inputmode="url" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+            placeholder="https://x.com/aiuniqreate/status/…  or  stack" aria-label="Link to the X post, or a keyword" aria-describedby="unlockHint">
+          <button class="btn" type="submit">Unlock Resource</button>
+        </form>
+        <p class="hint" id="unlockHint" role="alert" hidden></p>
+
+        <ol class="steps">
+          <li><b>1</b> Tap Share on the X post</li>
+          <li><b>2</b> Copy link</li>
+          <li><b>3</b> Paste it here</li>
+        </ol>
+        <div class="quick" id="quickRow"><span>Or type a keyword:</span></div>
+      </div>
+      <div class="mascot-stage" aria-hidden="true">
+        <img src="../assets/mascots/mascot-present-white.webp" alt="" width="852" height="1200">
+      </div>
+    </section>
+
+    <section class="result" id="result" aria-live="polite" hidden>
+      <div class="status-row">
+        <span class="badge" id="resultBadge">Unlocked</span>
+        <span class="status-note" id="resultNote"></span>
+      </div>
+      <article class="card" id="resourceCard"></article>
+
+      <aside class="studio-cta">
+        <div>
+          <h3>Want this built for your brand or agency?</h3>
+          <p>AIUNIQreate is an AI creative and launch studio: playable 3D browser demos, launch visuals and automated workflows for brands and agencies.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn" href="https://aiuniqreate.github.io/">Work with AIUNIQreate Studio →</a>
+          <a class="btn btn-ghost" href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ2-zQHndjFZctDJouTYvpHkKkFrll1eGD4zc84uXa9OcQ-swJBV1OD_rSlD6xRes8-xu17uL5Sj" target="_blank" rel="noopener noreferrer">Book a free 15-min call</a>
+        </div>
+      </aside>
+    </section>
+
+    <section class="picker" id="picker" aria-labelledby="pickerTitle" hidden>
+      <h3 id="pickerTitle">All Unlocked Resources</h3>
+      <div class="picker-grid" id="pickerGrid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>AIUNIQreate · AI Creative &amp; Launch Studio</span>
+      <span class="foot-links">
+        <a href="../">Studio</a>
+        <a href="https://x.com/aiuniqreate" target="_blank" rel="noopener noreferrer">X</a>
+        <a href="../resources/">Creator kits &amp; resources</a>
+      </span>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    "use strict";
+    var $ = function (s) { return document.querySelector(s); };
+    var form = $("#unlockForm"), input = $("#unlockInput"), hint = $("#unlockHint");
+    var result = $("#result"), card = $("#resourceCard"), picker = $("#picker"), grid = $("#pickerGrid");
+    var data = null;
+
+    var esc = function (s) {
+      return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+        return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+      });
+    };
+    var safeUrl = function (u) { return /^https:\/\//i.test(u || "") ? u : "#"; };
+
+    function bySlug(slug) {
+      if (!data || !slug) return null;
+      slug = String(slug).toLowerCase();
+      for (var i = 0; i < data.resources.length; i++) {
+        var r = data.resources[i];
+        if (r.slug === slug) return r;
+        var kw = r.keywords || [];
+        for (var j = 0; j < kw.length; j++) if (kw[j].toLowerCase() === slug) return r;
+      }
+      return null;
+    }
+
+    // Returns { id, user } for any x.com / twitter.com status URL, else null.
+    function parseX(raw) {
+      var s = raw.trim();
+      var m = s.match(/(?:^|\/\/|\s)(?:www\.|mobile\.|m\.)?(?:x|twitter)\.com\/(?:(i\/web|i)\/)?(?:([A-Za-z0-9_]{1,20})\/)?status(?:es)?\/(\d{5,25})/i);
+      if (!m) return null;
+      var user = (m[2] || "").toLowerCase();
+      if (user === "i" || m[1]) user = "";
+      return { id: m[3], user: user };
+    }
+
+    function showHint(msg) {
+      hint.innerHTML = msg;
+      hint.hidden = false;
+      input.setAttribute("aria-invalid", "true");
+    }
+    function clearHint() { hint.hidden = true; input.removeAttribute("aria-invalid"); }
+
+    var HINT = 'Tap <b>Share</b> → <b>Copy link</b> on the X post, or type <code>stack</code>, <code>3d</code>, or <code>neon</code>.';
+
+    function renderGroups(groups) {
+      if (!groups || !groups.length) return "";
+      return '<div class="groups">' + groups.map(function (g) {
+        return '<div class="group"><h3>' + esc(g.name) + '</h3>' + g.items.map(function (it) {
+          var extra = it.extra ? '<a class="extra" href="' + esc(safeUrl(it.extra.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(it.extra.label) + ' →</a>' : "";
+          return '<div class="repo"><span class="n">' + esc(it.n) + '</span><span><a class="name" style="text-decoration:none" href="' + esc(safeUrl(it.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(it.name) + '</a>' +
+            (it.own ? '<span class="own">AIUNIQreate</span>' : "") +
+            '<span class="desc">' + esc(it.desc) + '</span>' + extra + '</span></div>';
+        }).join("") + '</div>';
+      }).join("") + '</div>';
+    }
+
+    function render(resource, opts) {
+      opts = opts || {};
+      $("#resultBadge").textContent = "Unlocked";
+      $("#resultNote").textContent = opts.note || "";
+      var links = (resource.links || []).map(function (l) {
+        return '<a class="btn' + (l.kind === "primary" ? "" : " btn-ghost") + '" href="' + esc(safeUrl(l.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(l.label) + ' →</a>';
+      }).join("");
+      card.innerHTML =
+        '<h2>' + esc(resource.title) + '</h2>' +
+        (resource.summary ? '<p class="summary">' + esc(resource.summary) + '</p>' : "") +
+        (resource.note ? '<p class="note">' + esc(resource.note) + '</p>' : "") +
+        renderGroups(resource.groups) +
+        (resource.copy ? '<div class="copyblock"><div class="copyhead"><span>' + esc(resource.copyLabel || "Copy") + '</span>' +
+          '<button class="copybtn" type="button" id="copyBtn" aria-live="polite">Copy</button></div>' +
+          '<pre class="copytext" id="copyText"></pre></div>' : "") +
+        (links ? '<div class="links">' + links + '</div>' : "");
+      if (resource.copy) {
+        $("#copyText").textContent = resource.copy;
+        $("#copyBtn").addEventListener("click", function () { copyText(resource.copy, $("#copyBtn")); });
+      }
+      result.hidden = false;
+      result.classList.remove("reveal");
+      void result.offsetWidth;
+      result.classList.add("reveal");
+      renderPicker(resource.slug);
+      if (opts.scroll !== false) {
+        setTimeout(function () { result.scrollIntoView({ behavior: "smooth", block: "start" }); }, 60);
+      }
+    }
+
+    function renderPicker(activeSlug) {
+      grid.innerHTML = data.resources.map(function (r) {
+        return '<button class="pick" type="button" data-slug="' + esc(r.slug) + '"' + (r.slug === activeSlug ? ' aria-current="true"' : "") + '>' +
+          '<span class="k">' + esc(r.slug) + '</span><strong>' + esc(r.title) + '</strong></button>';
+      }).join("");
+      picker.hidden = false;
+    }
+
+    function fallbackCopy(text) {
+      var ta = document.createElement("textarea");
+      ta.value = text; ta.setAttribute("readonly", "");
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function copyText(text, btn) {
+      var done = function () {
+        btn.textContent = "Copied!";
+        btn.classList.add("done");
+        clearTimeout(btn._t);
+        btn._t = setTimeout(function () { btn.textContent = "Copy"; btn.classList.remove("done"); }, 2200);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done, function () { if (fallbackCopy(text)) done(); });
+      } else if (fallbackCopy(text)) done();
+    }
+
+    function unlock(raw, opts) {
+      opts = opts || {};
+      if (!data) return;
+      var value = String(raw || "").trim();
+      if (!value) { showHint(HINT); return; }
+
+      // Keyword / slug (allow "#stack" or "/stack")
+      var key = value.toLowerCase().replace(/^[#\/]+/, "").replace(/\s+/g, "-");
+      var direct = bySlug(key);
+      if (direct && !/\d{8,}/.test(value)) { clearHint(); render(direct, { note: opts.note }); return; }
+
+      // Bare numeric post ID
+      if (/^\d{8,25}$/.test(value)) {
+        var mappedBare = bySlug(data.posts[value]);
+        clearHint();
+        if (mappedBare) render(mappedBare, { note: opts.note });
+        else render(bySlug(data.featured), { note: "That post isn't mapped yet, so here is the latest featured resource. Pick any other below." });
+        return;
+      }
+
+      var x = parseX(value);
+      if (x) {
+        var mapped = bySlug(data.posts[x.id]);
+        if (mapped) { clearHint(); render(mapped, { note: opts.note }); return; }
+        if (!x.user || x.user === String(data.account || "aiuniqreate").toLowerCase()) {
+          clearHint();
+          render(bySlug(data.featured), { note: "Here's the latest featured resource from @aiuniqreate. Every unlocked resource is listed below." });
+          return;
+        }
+        showHint('That link is from @' + esc(x.user) + ', not @aiuniqreate. ' + HINT);
+        return;
+      }
+      showHint(HINT);
+    }
+
+    grid.addEventListener("click", function (e) {
+      var b = e.target.closest(".pick");
+      if (!b) return;
+      var r = bySlug(b.getAttribute("data-slug"));
+      if (r) { input.value = r.slug; clearHint(); render(r); }
+    });
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      unlock(input.value);
+      if (!result.hidden) {
+        try {
+          var u = new URL(location.href);
+          var typed = input.value.trim();
+          var px = parseX(typed);
+          u.searchParams.set("p", px ? px.id : typed);
+          history.replaceState(null, "", u.pathname + u.search);
+        } catch (err) {}
+      }
+    });
+    input.addEventListener("input", clearHint);
+
+    fetch("resources.json", { cache: "no-cache" })
+      .then(function (r) { if (!r.ok) throw new Error("resources " + r.status); return r.json(); })
+      .then(function (json) {
+        data = json;
+        var row = $("#quickRow");
+        data.resources.forEach(function (r) {
+          var c = document.createElement("button");
+          c.type = "button"; c.className = "chip"; c.textContent = r.slug;
+          c.addEventListener("click", function () { input.value = r.slug; clearHint(); render(r); });
+          row.appendChild(c);
+        });
+        var p = new URLSearchParams(location.search).get("p");
+        if (p) { input.value = p; unlock(p, { scroll: false }); }
+      })
+      .catch(function () { showHint("Resources could not load. Please refresh the page."); });
+  })();
+  </script>
+</body>
+</html>
