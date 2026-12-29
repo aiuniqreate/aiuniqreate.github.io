@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Get your BOOM | AIUNIQREATE</title>
+<meta name="description" content="Request a 3D reveal film with your brand, your message and your colours."><meta property="og:title" content="Your brand. One big BOOM."><meta property="og:description" content="Request a 3D reveal film with your brand, your words and your colours."><meta property="og:image" content="https://aiuniqreate.github.io/boom/og.jpg"><meta name="theme-color" content="#070b14"><link rel="icon" href="favicon.png">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#070b14;--card:#0e1220;--ink:#f4f1ea;--mut:#b0aaba;--line:rgba(255,255,255,.16);--lime:#c8ff2e;--li:#101400;--red:#ff4a2e}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 "Plus Jakarta Sans",system-ui,sans-serif}
+h1,h2,legend{font-weight:800;letter-spacing:-.03em;line-height:1.04;margin:0;text-wrap:balance}h1{font-size:clamp(42px,8vw,78px)}p{margin:0}
+.wrap{max-width:1120px;margin:auto;padding:20px}.brand{font-weight:800;letter-spacing:.02em;text-decoration:none;color:var(--ink)}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:end;padding-top:26px}.hero p{color:var(--mut);font-size:20px;max-width:32ch;margin:18px 0 26px}.hero img{width:100%;height:auto;max-width:370px;display:block;justify-self:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;border-radius:14px;background:var(--lime);color:var(--li);font-family:inherit;font-weight:800;font-size:18px;line-height:1;cursor:pointer;text-decoration:none}.btn:hover{filter:brightness(1.08)}.btn:active{transform:translateY(1px)}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px;align-items:start;border-top:1px solid var(--line);padding-top:40px;margin-top:0}
+form{display:grid;gap:38px;min-width:0}fieldset{border:0;margin:0;padding:0;min-width:0;display:grid;gap:16px}legend{font-size:28px;padding:0;margin-bottom:16px}
+label.f{display:grid;gap:7px;font-weight:700;font-size:16px}label small,.hint{font-weight:500;color:var(--mut);font-size:14px}
+input,select,textarea{width:100%;min-height:52px;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--ink);font-family:inherit;font-weight:500;font-size:17px;line-height:1.4;padding:13px 15px}textarea{min-height:96px;resize:vertical}input[type=color]{padding:6px;cursor:pointer}input[type=file]{padding:12px}::file-selector-button{background:var(--ink);color:#111;border:0;border-radius:8px;padding:7px 12px;font-family:inherit;font-weight:700;font-size:14px;margin-right:12px;cursor:pointer}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.themes{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.themes label{position:relative;cursor:pointer;border-radius:14px;overflow:hidden;aspect-ratio:4/3;background:#141a2c center/cover;display:flex;align-items:end;border:3px solid transparent}.themes input{position:absolute;opacity:0;inset:0;min-height:0}.themes b{position:relative;width:100%;padding:34px 14px 11px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-size:18px}.themes label:has(:checked){border-color:var(--lime)}.themes label:has(:checked)::after{content:"Picked";position:absolute;top:10px;right:10px;background:var(--lime);color:var(--li);font-weight:800;font-size:13px;padding:4px 10px;border-radius:8px}.themes label:has(:focus-visible){outline:3px solid var(--lime);outline-offset:3px}
+.any{background:var(--red)!important}.any b{background:none;color:#1a0400;font-size:22px;line-height:1.1}
+.side{position:sticky;top:20px;display:grid;gap:14px}.phone{position:relative;aspect-ratio:9/15;border-radius:26px;overflow:hidden;background:#111 center/cover;border:1px solid var(--line)}.phone canvas{position:absolute;inset:0;width:100%;height:100%}
+.phone::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(4,8,18,.62),rgba(4,8,18,.05) 60%);transition:background-color .35s}.phone.dark::before{background-color:rgba(2,4,10,.84)}
+.msg{position:absolute;left:18px;right:18px;top:15%;text-align:center;font-weight:800;line-height:1;letter-spacing:-.04em;overflow-wrap:anywhere;text-shadow:0 3px 18px rgba(0,0,0,.7)}.who{position:absolute;left:18px;right:18px;top:6%;text-align:center;font-weight:700;font-size:15px;text-shadow:0 1px 8px #000}.who img{height:34px;max-width:140px;object-fit:contain;display:block;margin:auto}
+.slam .msg{animation:slam .5s cubic-bezier(.2,1.5,.4,1)}.slam{animation:shake .45s}.flash::after{content:"";position:absolute;inset:0;background:#fff3dc;animation:fl .4s forwards}
+@keyframes slam{from{transform:scale(2.6);opacity:0}}@keyframes fl{to{opacity:0}}@keyframes shake{20%{transform:translate(6px,-7px)}45%{transform:translate(-6px,5px)}70%{transform:translate(3px,-2px)}}
+.ok{display:flex;gap:12px;font-weight:500;font-size:15px;color:var(--mut)}.ok input{width:22px;min-height:22px;flex:none;accent-color:var(--lime)}
+.done{display:none;grid-template-columns:260px 1fr;gap:36px;align-items:center;padding:60px 0}.done img{width:100%;height:auto}.sent .main,.sent .hero{display:none}.sent .done{display:grid}.done h2{font-size:clamp(38px,7vw,64px)}.done p{margin:16px 0 0;color:var(--mut);font-size:19px;max-width:40ch}
+footer{color:var(--mut);font-size:14px;padding:34px 0 20px}footer a{color:var(--ink)}
+@media(max-width:860px){.hero{grid-template-columns:1fr 40%;gap:4px;align-items:end}h1{font-size:clamp(36px,10vw,60px)}.hero p{font-size:17px}.main{grid-template-columns:minmax(0,1fr);gap:30px}.side{position:static;order:-1;max-width:300px;width:100%;margin:auto}.done{grid-template-columns:1fr}.done img{max-width:200px}}
+@media(max-width:430px){.two{grid-template-columns:minmax(0,1fr)}legend{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head><body><div class="wrap">
+<a class="brand" href="https://aiuniqreate.github.io/">AIUNIQREATE</a>
+<section class="hero"><div><h1>Your brand. One big BOOM.</h1><p>A 3D reveal film with your name, your message and your colours. Tell me the moment and I'll plan it with you.</p><a class="btn" href="#form">Start my BOOM</a></div><img src="point.webp" alt="The AIUNIQREATE mascot in a black hoodie, pointing at you" width="852" height="1200"></section>
+<div class="main" id="form">
+<form method="POST" enctype="multipart/form-data">
+<fieldset><legend>What are we celebrating?</legend>
+<label class="f">The moment<select name="Moment" required><option value="">Choose one</option><option>New Year message</option><option>Follower milestone</option><option>Product or app launch</option><option>Sale or offer</option><option>Festival or event</option><option>Business anniversary</option><option>Something else</option></select></label>
+<label class="f">The big words <small>These burst onto the screen. Short hits harder: up to 24 characters.</small><input name="Big words" id="m" maxlength="24" placeholder="Happy 2027" required></label>
+<label class="f">The line under it <small>Optional</small><input name="Second line" maxlength="60" placeholder="Thank you for an amazing year"></label></fieldset>
+<fieldset><legend>Pick your world</legend><div class="themes">
+<label style="background-image:url(snow.jpg)"><input type="radio" name="World" value="Snow Rally" data-i="snow" checked><b>Snow Rally</b></label>
+<label style="background-image:url(neon.jpg)"><input type="radio" name="World" value="Neon City" data-i="neon"><b>Neon City</b></label>
+<label style="background-image:url(volcano.jpg)"><input type="radio" name="World" value="Volcano" data-i="volcano"><b>Volcano</b></label>
+<label class="any"><input type="radio" name="World" value="Something new" data-i=""><b>Something new, just for my brand</b></label></div></fieldset>
+<fieldset><legend>Your brand</legend><div class="two">
+<label class="f">Brand name<input name="Brand" id="b" maxlength="60" autocomplete="organization" required></label>
+<label class="f">Main colour<input type="color" name="Brand colour" id="c" value="#c8ff2e"></label></div>
+<label class="f">Logo <small>PNG, JPG or PDF, up to 5 MB. A transparent PNG works best.</small><input type="file" name="attachment" id="l" accept=".png,.jpg,.jpeg,.webp,.pdf"></label>
+<label class="f">Website or Instagram<input name="Brand link" maxlength="200" placeholder="@yourbrand"></label></fieldset>
+<fieldset><legend>The plan</legend><div class="two">
+<label class="f">When do you need it?<input type="date" name="Deadline" id="d" required></label>
+<label class="f">Where will you post it?<select name="Format"><option>Reel or Story (tall)</option><option>YouTube or website (wide)</option><option>Square post</option><option>More than one</option></select></label></div>
+<label class="f">Budget in US dollars<select name="Budget" required><option value="">Choose one</option><option>Under $100</option><option>$100 to $250</option><option>$250 to $500</option><option>Over $500</option><option>Not sure yet</option></select></label>
+<label class="f">Anything else? <small>Optional. A product to show, a style you love, a must-have.</small><textarea name="Notes" maxlength="1000"></textarea></label></fieldset>
+<fieldset><legend>Where do I reply?</legend><div class="two"><label class="f">Your name<input name="Name" autocomplete="name" maxlength="80" required></label><label class="f">Email<input type="email" name="email" autocomplete="email" required></label></div>
+<label class="ok"><input type="checkbox" required><span>I own this logo or have permission to use it, and I'm happy to be emailed about this request.</span></label>
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none"><input type="hidden" name="_subject" id="sj" value="New BOOM request"><input type="hidden" name="_template" value="table"><input type="hidden" name="_next" id="nx">
+<div><button class="btn">Send my BOOM request</button><p class="hint" style="margin-top:12px">This is free and you're not ordering yet. You get the plan and the price before any work starts.</p></div></fieldset>
+</form>
+<aside class="side"><div class="phone" id="ph"><canvas id="cv"></canvas><div class="who" id="w">Your brand</div><div class="msg" id="g">Happy 2027</div></div><button class="btn" type="button" id="go">Play my BOOM</button><p class="hint">A quick sketch of your idea. The real film is full 3D with sound.</p></aside>
+</div>
+<section class="done"><img src="wave.webp" alt="The AIUNIQREATE mascot waving"><div><h2 id="dh" tabindex="-1">Got it. BOOM.</h2><p>Your request is in. I'll read it and reply by email with an idea, a price and the next step.</p><p><a class="btn" href="https://www.instagram.com/aiuniqreate/">Back to Instagram</a></p></div></section>
+<footer>AIUNIQREATE · <a href="mailto:aiuniqreate@gmail.com">aiuniqreate@gmail.com</a><br>Your details are used only to answer this request. The form is delivered to my inbox by FormSubmit.</footer>
+</div>
+<script>
+// LIVE = the delivery address. Empty = draft mode: nothing is sent, the thank-you screen just shows.
+const LIVE='https://formsubmit.co/aiuniqreate@gmail.com';
+const $=i=>document.getElementById(i),F=document.forms[0],ph=$('ph');let logo='';
+const fit=()=>{const s=$('m').value.trim()||'Happy 2027',L=Math.max(...s.split(/\s+/).map(x=>x.length));$('g').textContent=s;$('g').style.fontSize=Math.min(84,Math.max(26,(ph.clientWidth-36)/(L*.62)))+'px';$('g').style.color=lum($('c').value)<.22?'#fff':$('c').value;$('w').textContent=$('b').value||'Your brand';if(logo){const i=new Image;i.src=logo;i.alt='Your logo';$('w').replaceChildren(i);}const t=F.World.value,i=F.querySelector('[name=World]:checked').dataset.i;ph.style.backgroundImage=i?`url(${i}.jpg)`:'none';ph.style.backgroundColor=i?'#111':'#8c1d0c';$('sj').value='New BOOM request: '+($('b').value||'')+' · '+t;};
+const lum=h=>{const v=[1,3,5].map(i=>parseInt(h.substr(i,2),16)/255);return .2126*v[0]+.7152*v[1]+.0722*v[2];};
+F.addEventListener('input',fit);addEventListener('resize',fit);
+$('l').onchange=e=>{const f=e.target.files[0];e.target.setCustomValidity(f&&f.size>5e6?'Please choose a logo under 5 MB.':'');e.target.reportValidity();if(logo)URL.revokeObjectURL(logo);logo=f&&/^image/.test(f.type)?URL.createObjectURL(f):'';fit();};
+{const d=new Date;d.setMinutes(d.getMinutes()-d.getTimezoneOffset());$('d').min=d.toISOString().slice(0,10);}
+let raf;const play=()=>{const c=$('cv'),x=c.getContext('2d'),W=c.width=ph.clientWidth*2,H=c.height=ph.clientHeight*2,col=[$('c').value,'#fff','#ffc04a','#ff4a2e'];cancelAnimationFrame(raf);x.clearRect(0,0,W,H);ph.className='phone dark';$('g').style.visibility='hidden';
+ setTimeout(()=>{$('g').style.visibility='';ph.className='phone slam flash';const P=[],still=matchMedia('(prefers-reduced-motion:reduce)').matches;if(still)return;for(const[u,v,t]of[[.25,.3,0],[.78,.24,.2],[.5,.14,.5],[.2,.16,.9],[.8,.4,1.2]])for(let i=0;i<90;i++){const a=Math.random()*6.28,s=(.55+.45*Math.random())*W*.62;P.push([u*W,v*H,Math.cos(a)*s,Math.sin(a)*s,t,col[i%4]]);}
+ const t0=performance.now(),f=n=>{const T=(n-t0)/1000;x.clearRect(0,0,W,H);for(const[a,b,vx,vy,t,k]of P){const q=T-t;if(q<0||q>1.5)continue;const e=(1-Math.exp(-2.4*q))/2.4;x.globalAlpha=1-q/1.5;x.fillStyle=k;x.beginPath();x.arc(a+vx*e,b+vy*e+H*.10*q*q,5*(1-q/2.2),0,7);x.fill();}if(T<2.8)raf=requestAnimationFrame(f);};raf=requestAnimationFrame(f);},650);};
+$('go').onclick=play;
+const done=()=>{document.body.classList.add('sent');scrollTo(0,0);$('dh').focus();};if(location.hash==='#sent')done();
+if(LIVE){F.action=LIVE;$('nx').value=location.href.split('#')[0]+'#sent';}
+F.onsubmit=e=>{if(!LIVE){e.preventDefault();done();}};fit();
+</script></body></html>
